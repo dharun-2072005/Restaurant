@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Landing Page</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">🍽 Tasty Bites</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu-section">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="text-light text-center d-flex align-items-center hero">
+  <div class="container">
+    <h1 class="fw-bold display-4">Fresh. Delicious. Affordable.</h1>
+    <p class="lead">Your taste matters — we cook it with love.</p>
+    <a href="#menu-section" class="btn btn-warning btn-lg">Explore Menu</a>
+  </div>
+</section>
+
+<!-- Menu Section -->
+<section id="menu-section" class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Our Best Sellers</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card shadow menu-card">
+          <img src="tasty-burger-french-fries-fire-close-up-home-made-flames-137249900.webp" class="card-img-top" />
+          <div class="card-body">
+            <h5>Burger Combo</h5>
+            <p>₹199</p>
+            <button class="btn btn-dark">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow menu-card">
+          <img src="./thumb__700_0_0_0_auto.jpg" class="card-img-top" />
+          <div class="card-body">
+            <h5>Chicken Biryani</h5>
+            <p>₹249</p>
+            <button class="btn btn-dark">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow menu-card">
+          <img src="./food-pizza-wallpaper-paper-poster-1-vp-221221-617-poster-smoky-original-imag9wjrxfzzhrpd.webp" class="card-img-top" />
+          <div class="card-body">
+            <h5>Pizza Classic</h5>
+            <p>₹299</p>
+            <button class="btn btn-dark">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="bg-dark text-light py-5 text-center">
+  <div class="container">
+    <h3 class="fw-bold mb-3">Contact Us</h3>
+    <p>Email: support@tastybites.com</p>
+    <p>Phone: 9876543210</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-light text-center py-3">
+  <p class="m-0">© 2025 Tasty Bites - All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
